@@ -7,7 +7,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/haseeb-services/',
+    base: '/Haseeb-Services-/',
     plugins: [
       react(),
       tailwindcss(),
